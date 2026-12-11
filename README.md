@@ -2,7 +2,7 @@
 
 **AI Developer | Generative AI | Agentic Systems | Computer Vision**
 
-[Email](mailto:shayanalikhan.ai@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shayan-ali-khan-ai) · [GitHub](https://github.com/ShayanAliKhan01)
+[Email](mailto\:shayanalikhan.ai@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shayan-ali-khan-ai) · [GitHub](https://github.com/ShayanAliKhan01)
 
 ---
 
@@ -75,15 +75,15 @@ Interested in building practical AI systems involving LLMs, RAG, multi-agent arc
 
 ### Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Languages | Python, R, SQL |
-| Generative AI | LangChain, LangGraph, RAG, MCP, Ollama |
-| ML / DL | PyTorch, TensorFlow, Keras, Scikit-learn |
-| Computer Vision | OpenCV, YOLO, MediaPipe |
-| Backend | FastAPI, REST APIs |
-| Automation | n8n |
-| Tools | Git, Claude Code, Streamlit |
+| Category        | Technologies                             |
+| --------------- | ---------------------------------------- |
+| Languages       | Python, R, SQL                           |
+| Generative AI   | LangChain, LangGraph, RAG, MCP, Ollama   |
+| ML / DL         | PyTorch, TensorFlow, Keras, Scikit-learn |
+| Computer Vision | OpenCV, YOLO, MediaPipe                  |
+| Backend         | FastAPI, REST APIs                       |
+| Automation      | n8n                                      |
+| Tools           | Git, Claude Code, Streamlit              |
 
 ### Education
 
@@ -111,11 +111,6 @@ FAST University · 30+ teams
 
 ---
 
-<p align="center">
-  <a href="mailto:shayanalikhan.ai@gmail.com">Contact Me</a> ·
-  <a href="https://www.linkedin.com/in/shayan-ali-khan-ai">LinkedIn</a>
-</p>
+\<p align="center">   \<a href="mailto\:shayanalikhan.ai\@gmail.com">Contact Me\</a> ·   \<a href="[https://www.linkedin.com/in/shayan-ali-khan-ai](https://www.linkedin.com/in/shayan-ali-khan-ai)">LinkedIn\</a> \</p>
 
-<p align="center">
-  <sub>Building practical AI systems.</sub>
-</p>
+\<p align="center">   \<sub>Building practical AI systems.\</sub> \</p>
