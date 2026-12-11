@@ -1,131 +1,121 @@
 # Shayan Ali Khan
 
-<div>
+**AI Developer | Generative AI | Agentic Systems | Computer Vision**
 
-**AI Developer &nbsp;|&nbsp; Generative AI &nbsp;|&nbsp; RAG &nbsp;|&nbsp; Computer Vision**
-
-[![Email](https://img.shields.io/badge/shayanalikhan.ai@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:shayanalikhan.ai@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shayan-ali-khan-ai)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/ShayanAliKhan01)
-
-</div>
+[Email](mailto:shayanalikhan.ai@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shayan-ali-khan-ai) · [GitHub](https://github.com/ShayanAliKhan01)
 
 ---
 
-## About
+### About
 
-Hi, I'm Shayan — a Final Year AI student at Dawood University of Engineering & Technology (DUET), Karachi. I build end-to-end AI systems specializing in Generative AI, RAG architectures, and Computer Vision. Recently secured **3rd place out of 30+ teams** at the Vibe Coding Competition, PROCOM'26 (FAST University), shipping complex AI-driven solutions under pressure.
+AI Developer at **Maaz Technologies**, working on OmniChatStack, a live SaaS product.
 
-Currently building **Ustad**, a Socratic multi-agent AI tutoring platform for Pakistani SSC/HSC students using LangGraph, RAG, and bilingual Urdu/English support. I'm also exploring MCP tooling, multi-LLM pipelines, and agentic workflows.
+Final-year Artificial Intelligence student at Dawood University of Engineering & Technology (DUET), Karachi.
 
----
+Interested in building practical AI systems involving LLMs, RAG, multi-agent architectures, MCP and Computer Vision.
 
-## Tech Stack
+### Experience
 
-**Languages**&nbsp;&nbsp;
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+**Junior AI Developer — Maaz Technologies**
+`September 2026 – Present`
 
-**Generative AI & Agents**&nbsp;&nbsp;
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat)
-![MCP](https://img.shields.io/badge/MCP-CC785C?style=flat)
-![RAG](https://img.shields.io/badge/RAG-6B48FF?style=flat)
+- Developing AI agents, chat agents and voice agents.
+- Integrating AI models into a live SaaS product.
+- Contributing to frontend, backend and automation workflows.
 
-**ML / DL**&nbsp;&nbsp;
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+**AI Intern — Maaz Technologies**
+`July 2026 – August 2026`
 
-**Computer Vision**&nbsp;&nbsp;
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=flat&logoColor=black)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat)
+- Developed RAG pipelines and backend services.
+- Built web scraping and data ingestion workflows.
 
-**Backend & Deployment**&nbsp;&nbsp;
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat)
+### Featured Projects
 
-**Tools**&nbsp;&nbsp;
-![Claude Code](https://img.shields.io/badge/Claude_Code-CC785C?style=flat)
-![Git](https://img.shields.io/badge/Git-F05033?style=flat&logo=git&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat)
+**Ustad — Multi-Agent AI Tutoring Platform** `FYP`
 
----
+`LangGraph · RAG · LanceDB · FastAPI`
 
-## Projects
+- Socratic tutoring system for Pakistani SSC/HSC students.
+- Four-agent architecture with bilingual Urdu/English support.
+- Personalized learning and online/offline inference.
 
-### 🎓 Ustad — Agentic Socratic Tutor *(FYP — In Progress)*
-`LangGraph` `RAG` `LanceDB` `FastAPI` `LLaMA 3.1` `DeepSeek-R1`
+**Real-Time Driver Drowsiness Detection**
 
-Multi-agent tutoring system for Pakistani SSC/HSC students. Four-agent LangGraph architecture (Orchestrator, Teaching, Critic, Memory Manager) with RAG-grounded lesson delivery, bilingual Urdu/English support, and dual online/offline inference modes. Personalized knowledge tracking across sessions.
+`Python · OpenCV · MediaPipe`
 
----
+- Facial landmark analysis using EAR and MAR.
+- Multi-level audio alerts for fatigue detection.
 
-### 🚗 Real-Time Driver Drowsiness Detection
-`Python` `OpenCV` `MediaPipe`
+**Face Emotion Recognition**
 
-Production-ready CV pipeline using facial landmarks to compute Eye/Mouth Aspect Ratios (EAR/MAR) for micro-sleep detection. Triggers multi-level audio alerts targeting the 100,000+ annual crashes attributed to driver fatigue. Designed for commercial fleet deployment.
+`TensorFlow · Keras · MobileNetV2`
 
----
+- Benchmarked three CNN architectures on FER-2013.
+- Achieved 69.2% validation accuracy.
+- Live webcam demo at 24 FPS on CPU.
 
-### 😐 Face Emotion Recognition — Live Webcam Overlay
-`TensorFlow` `Keras` `OpenCV` `MobileNetV2`
+**Self-Correcting Multi-LLM Pipeline**
 
-Benchmarked 3 CNN architectures (scratch-built CNN, VGG fine-tune, MobileNetV2) on FER-2013 (35,000+ images). MobileNetV2 achieved 69.2% validation accuracy across 7 emotion categories. Deployed as a live 24 FPS CPU demo with CLAHE preprocessing.
+`Ollama · Groq · Together AI · DeepSeek-R1`
 
----
+- Combines local and cloud-based language models.
+- Uses an evaluator for response assessment and correction.
 
-### 🔗 Self-Correcting Multi-LLM Pipeline
-`Ollama` `Groq` `Together AI` `DeepSeek-R1`
+**Weather MCP Server**
 
-Multi-LLM pipeline routing queries across cloud APIs (Groq, Together AI) with a local Ollama TinyLlama fallback for offline capability. DeepSeek-R1 acts as an autonomous evaluator executing a self-correcting loop until a verified answer is confirmed.
+`Python · MCP · JSON-RPC`
 
----
+- Asynchronous weather tools with natural language interaction.
 
-### 🌦️ Context-Aware Weather MCP Server
-`Python` `MCP` `JSON-RPC 2.0` `Streamlit`
+**Pakistan RAG Assistant**
 
-MCP server using JSON-RPC 2.0 and async/await for concurrent real-time weather data orchestration. Automated tool registration and AI pipelines generate natural language forecasts from unstructured user queries via a Streamlit interface.
+`Python · LLaMA 3 · Sentence Embeddings`
 
----
+- Document-based question answering with semantic retrieval.
 
-### 🇵🇰 Pakistan RAG Assistant
-`Python` `LLaMA 3` `Streamlit` `Sentence Embeddings`
+### Technical Skills
 
-RAG assistant eliminating retrieval bottlenecks from unstructured Word documents. Efficient text chunking + semantic search with a Streamlit interface featuring session-state memory for multi-turn queries.
+| Category | Technologies |
+|---|---|
+| Languages | Python, R, SQL |
+| Generative AI | LangChain, LangGraph, RAG, MCP, Ollama |
+| ML / DL | PyTorch, TensorFlow, Keras, Scikit-learn |
+| Computer Vision | OpenCV, YOLO, MediaPipe |
+| Backend | FastAPI, REST APIs |
+| Automation | n8n |
+| Tools | Git, Claude Code, Streamlit |
 
----
+### Education
 
-## Honours & Awards
+**B.S. Artificial Intelligence**
 
-🏆 **3rd Place — Vibe Coding Competition, PROCOM'26** *(30+ teams, FAST University)*
-Shipped autonomous pathfinding, dynamic obstacle avoidance mechanics, and a full-stack web deployment under intense time pressure using AI coding agents and LLM orchestration.
+Dawood University of Engineering & Technology (DUET)
 
----
+`2023 – 2027 (Expected)`
 
-## Certifications
+### Achievements
 
-- Supervised Machine Learning: Regression & Classification — *DeepLearning.AI*
-- Claude Code in Action — *Anthropic*
-- Google AI Essentials — *Google*
-- Google AI — *Google*
-- Google IT Automation with Python *(In Progress)* — *Google*
-- Agentic & Robotic AI Engineer *(In Progress)* — *PIAIC*
-- n8n Course Level 1 — *n8n*
+**3rd Place — PROCOM'26 Vibe Coding Competition**
+
+FAST University · 30+ teams
+
+### Certifications
+
+- Supervised Machine Learning — DeepLearning.AI
+- Claude Code in Action — Anthropic
+- Google AI Essentials — Google
+- Google AI — Google
+- Google IT Automation with Python — In Progress
+- Agentic & Robotic AI Engineer — PIAIC (In Progress)
+- n8n Course Level 1 — n8n
 
 ---
 
-## GitHub Stats
+<p align="center">
+  <a href="mailto:shayanalikhan.ai@gmail.com">Contact Me</a> ·
+  <a href="https://www.linkedin.com/in/shayan-ali-khan-ai">LinkedIn</a>
+</p>
 
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ShayanAliKhan01&theme=default&hide_border=true&include_all_commits=false&count_private=false)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShayanAliKhan01&theme=default&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-
-</div>
+<p align="center">
+  <sub>Building practical AI systems.</sub>
+</p>
