@@ -6,7 +6,7 @@
 
 Chatbots, voice agents and automation. I also build the backend and the interface around it.
 
-**[See my portfolio](https://shayanalikhan01.github.io)** &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/shayan-ali-khan-ai) &nbsp;&nbsp; [Email](mailto:shayankhanofficial01@gmail.com) &nbsp;&nbsp; [CV](https://shayanalikhan01.github.io/assets/Shayan-Ali-Khan-CV.pdf)
+**[See my portfolio](https://shayanalikhan01.github.io)** &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/shayan-ali-khan-ai) &nbsp;&nbsp; [Email](mailto:sakhan.dev@gmail.com) &nbsp;&nbsp; [CV](https://shayanalikhan01.github.io/assets/Shayan-Ali-Khan-CV.pdf)
 
 <br>
 
