@@ -1,8 +1,6 @@
 <p align="center">
-  <a href="https://shayanalikhan01.github.io"><img src="banner.png" alt="Shayan Ali Khan, AI developer. Karachi, Pakistan" width="100%"></a>
+  <a href="https://shayanalikhan01.github.io"><img src="banner.png" alt="AI developer. I build AI into products people use" width="100%"></a>
 </p>
-
-### I build AI into products people use.
 
 Chatbots, voice agents and automation. I also build the backend and the interface around it.
 
