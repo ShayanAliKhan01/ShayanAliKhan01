@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://shayanalikhan01.github.io"><img src="banner.png" alt="Shayan Ali Khan, AI developer. Karachi, open to remote work" width="100%"></a>
+  <a href="https://shayanalikhan01.github.io"><img src="banner.png" alt="Shayan Ali Khan, AI developer. Karachi, Pakistan" width="100%"></a>
 </p>
 
 ### I build AI into products people use.
