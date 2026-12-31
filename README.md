@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://shayanalikhan01.github.io"><img src="banner.png" alt="AI developer. I build AI into products people use" width="100%"></a>
+  <a href="https://shayanalikhan01.github.io"><img src="ai-developer.png" alt="AI developer. I build AI into products people use" width="100%"></a>
 </p>
 
 Chatbots, voice agents and automation. I also build the backend and the interface around it.
