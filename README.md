@@ -2,9 +2,9 @@
   <a href="https://shayanalikhan01.github.io"><img src="banner.png" alt="Shayan Ali Khan, AI developer. Karachi, open to remote work" width="100%"></a>
 </p>
 
-### I build AI that talks to people.
+### I build AI into products people use.
 
-It answers chats, picks up phone calls and follows up on its own. I also build the screens and the backend around it.
+Chatbots, voice agents and automation. I also build the backend and the interface around it.
 
 **[See my portfolio](https://shayanalikhan01.github.io)** &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/shayan-ali-khan-ai) &nbsp;&nbsp; [Email](mailto:shayankhanofficial01@gmail.com) &nbsp;&nbsp; [CV](https://shayanalikhan01.github.io/assets/Shayan-Ali-Khan-CV.pdf)
 
